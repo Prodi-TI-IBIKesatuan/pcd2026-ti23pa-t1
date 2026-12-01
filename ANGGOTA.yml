@@ -3,7 +3,7 @@
 # peran: data, klasik, modern, evaluasi (boleh lebih dari satu, pisahkan dengan koma).
 #        Keempat peran harus ada yang memegang. Lihat proyek/README.md di repo kelas-pcd-2026.
 kelas: ti23pa
-topik: t1
+topik: T1 (Pengenalan Pelat Nomor)
 anggota:
   - github: JoshuaChrisensa23
     nama: "Joshua Taftftarel Petra Chrisensa"
@@ -19,4 +19,4 @@ anggota:
     peran: "Modern"
   - github: astriaaaa0
     nama: "Astria Dwi Savitri"
-    peran: "Klasik"
+    peran: "Metode Klasik"
