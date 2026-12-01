@@ -4,7 +4,7 @@ Proyek kelompok **Pengolahan Citra Digital 2026** · kelas `ti23pa` · topik **T
 
 [![Cek proyek](https://github.com/Prodi-TI-IBIKesatuan/pcd2026-ti23pa-t1/actions/workflows/cek-proyek.yml/badge.svg)](https://github.com/Prodi-TI-IBIKesatuan/pcd2026-ti23pa-t1/actions/workflows/cek-proyek.yml)
 
-**Lingkup kelompok kami:** [isi: satu kalimat, mis. "pelat motor"]
+**Lingkup kelompok kami:** Dapat mendeteksi objek plat nomor di dalam suatu citra!
 
 Menemukan letak pelat nomor pada foto kendaraan di lingkungan nyata, lalu membaca karakternya. Anggota dan perannya ada di [ANGGOTA.yml](ANGGOTA.yml); cara kerja kelompok ada di [PANDUAN.md](PANDUAN.md).
 
@@ -19,8 +19,8 @@ Menemukan letak pelat nomor pada foto kendaraan di lingkungan nyata, lalu membac
 
 ## Dataset (Tahap 1)
 
-- Jumlah citra: [isi, minimal 250]
-- Foto sendiri: [isi, minimal 75, 15 per anggota]
+- Jumlah citra: 891
+- Foto sendiri: 75
 - Sumber data tambahan dan lisensinya: [isi, atau tulis "tidak ada"]
 - Langkah preprocessing: [isi, ringkas dan berurutan]
 

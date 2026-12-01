@@ -19,7 +19,7 @@ pcd2026-ti23pa-t1/
 ```
 
 ## Alur kerja: dari Colab ke `main`
-
+c
 `main` dikunci: perubahan hanya masuk lewat *pull request* yang disetujui satu anggota lain dan lolos pemeriksaan **cek**.
 
 1. **Buat branch** di github.com: tombol branch `main` → ketik nama baru, mis. `t1-preprocessing-andi` → *Create branch*. Dialog Colab hanya menampilkan branch yang sudah ada.

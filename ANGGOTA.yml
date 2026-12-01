@@ -3,20 +3,24 @@
 # peran: data, klasik, modern, evaluasi (boleh lebih dari satu, pisahkan dengan koma).
 #        Keempat peran harus ada yang memegang. Lihat proyek/README.md di repo kelas-pcd-2026.
 kelas: ti23pa
-topik: t1
+topik: t1 (Deteksi Plat Nomor)
 anggota:
   - github: JoshuaChrisensa23
-    nama: "[isi]"
+    nama: "Jos"
     peran: "[isi]"
+
   - github: razervio
-    nama: "[isi]"
-    peran: "[isi]"
+    nama: "Vio"
+    peran: "Preprocessing + Anotasi"
+
   - github: N4H7
-    nama: "[isi]"
-    peran: "[isi]"
+    nama: "Jonathan"
+    peran: "Tahap akhir Demo"
+
   - github: TiurmaTaqiyyahafizh
-    nama: "[isi]"
+    nama: "Tiur"
     peran: "[isi]"
+
   - github: astriaaaa0
-    nama: "[isi]"
+    nama: "Uwi"
     peran: "[isi]"
