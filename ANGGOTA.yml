@@ -6,21 +6,17 @@ kelas: ti23pa
 topik: t1 (Deteksi Plat Nomor)
 anggota:
   - github: JoshuaChrisensa23
-    nama: "Jos"
-    peran: "[isi]"
-
+    nama: "Joshua Taftftarel Petra Chrisensa"
+    peran: "Data Klasik"
   - github: razervio
-    nama: "Vio"
-    peran: "Preprocessing + Anotasi"
-
+    nama: "Alvio Reza Febrian"
+    peran: "Data"
   - github: N4H7
     nama: "Jonathan"
-    peran: "Tahap akhir Demo"
-
+    peran: "Evaluasi"
   - github: TiurmaTaqiyyahafizh
-    nama: "Tiur"
-    peran: "[isi]"
-
+    nama: "Tiurma Taqiyyahafizh"
+    peran: "Modern"
   - github: astriaaaa0
-    nama: "Uwi"
-    peran: "[isi]"
+    nama: "Astria Dwi Savitri"
+    peran: "Klasik"
