@@ -19,7 +19,7 @@ Menemukan letak pelat nomor pada foto kendaraan di lingkungan nyata, lalu membac
 
 ## Dataset (Tahap 1)
 
-- Jumlah citra: 304 (75 citra asli, 229 citra internet)
+- Jumlah citra: 591
 - Foto sendiri: Alvio 15, Jonathan 15, Tiurma 15, Astria 15, Josh 16
 - Sumber data tambahan dan lisensinya: Kaggle & Zenodo (Creative Commons Attribution 4.0 International / CC BY 4.0 — Copyright: "Original dataset by Roboflow user 'anpr'. Curated and republished for citation purposes.")
 - Langkah preprocessing: Resize Gambar (Maks 1024px): Mengubah ukuran gambar dengan batas maksimal 1024 piksel untuk menyelaraskan dimensi citra dan mempercepat proses komputasi.
