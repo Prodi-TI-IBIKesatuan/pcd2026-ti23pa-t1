@@ -2,7 +2,7 @@
 
 Tautan folder Google Drive: https://drive.google.com/drive/folders/1rNsSajciyGwXDsJ48--4FoHYs-t4PoZV
 
-Jumlah citra: 591
+Jumlah citra: 581
 
 Foto sendiri per anggota: Alvio 15, Jonathan 15, Tiurma 15, Astria 15, Josh 16
 
