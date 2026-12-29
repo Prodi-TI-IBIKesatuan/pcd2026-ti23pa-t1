@@ -34,9 +34,9 @@ Rincian dataset, format anotasi, dan tautan Drive: [data/README.md](data/README.
 
 | Metode                      | Jenis  | IoU   | CER   |
 | --------------------------- | ------ | ----- | ----- |
-| [isi: nama metode klasik 1] | klasik | [isi] | [isi] |
-| [isi: nama metode klasik 2] | klasik | [isi] | [isi] |
-| [isi: nama metode klasik 3] | klasik | [isi] | [isi] |
+| Morphological Closing + Multi-Contour Geometric Filtering | klasik | 0.03145038786660226 |  1.0 |
+| Histogram of Oriented Gradients + Support Vector Machine | klasik | 0.3466291871550711 | 1.0 |
+| Segmentasi Karakter + Template Matching | klasik | 0.42149982626215005 | 0.814843728656121   |
 | [isi: nama model]           | modern | [isi] | [isi] |
 
 - **Uji ablasi:** [isi: parameter atau langkah yang diubah, dan pengaruhnya pada metrik]
@@ -55,4 +55,11 @@ Tuliskan setiap kode, model, dataset, atau bantuan AI yang dipakai beserta sumbe
 
 | Yang dipakai | Sumber | Dipakai untuk |
 | ------------ | ------ | ------------- |
-| [isi]        | [isi]  | [isi]         |
+| Dataset ANPR (*Original dataset by Roboflow user 'anpr'*) | Kaggle & Zenodo (Lisensi CC BY 4.0) | Data citra pelat nomor tambahan pada `01_dataset_preprocessing.ipynb` dan evaluasi |
+| Foto pelat nomor milik kelompok (Alvio, Jonathan, Tiurma, Astria, Josh) | Foto dan dokumentasi mandiri oleh anggota kelompok | Data citra asli Indonesia yang digabung dengan dataset ANPR (total 581 citra) |
+| OpenCV (`cv2.createCLAHE`, `cv2.GaussianBlur`, `cv2.Canny`) | [OpenCV](https://github.com/opencv/opencv) (Lisensi Apache-2.0) | Preprocessing citra pada `01_dataset_preprocessing.ipynb` (peningkatan kontras, reduksi noise, dan deteksi tepi) |
+| Morfologi + Kontur (`cv2.morphologyEx`, `cv2.findContours`) | [OpenCV - Morphological Transformations](https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html), [OpenCV - Contours](https://docs.opencv.org/4.x/d4/d73/tutorial_py_contours_begin.html) | Lokalisasi kandidat pelat berdasarkan rasio aspek dan luas pada metode klasik 1 (`02_metode_klasik.ipynb`) |
+| HOG + Linear SVM (`cv2.HOGDescriptor`, `cv2.ml.SVM_create`) | Dalal & Triggs (CVPR 2005), [OpenCV - Support Vector Machines](https://docs.opencv.org/4.x/d1/d73/tutorial_introduction_to_svm.html) | Ekstraksi fitur gradien dan klasifikasi *sliding window* pada metode klasik 2 (`02_metode_klasik.ipynb`) |
+| Segmentasi Karakter + Template Matching (`cv2.MORPH_BLACKHAT`, `cv2.Sobel`, `cv2.connectedComponentsWithStats`, `cv2.matchTemplate`) | [OpenCV - Image Thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html), [OpenCV - Template Matching](https://docs.opencv.org/4.x/d4/dc6/tutorial_py_template_matching.html) | Segmentasi karakter pelat dan pengenalan karakter berbasis *Normalized Cross-Correlation* (`TM_CCOEFF_NORMED`) pada metode klasik 3 (`02_metode_klasik.ipynb`) |
+| SciPy (`connected_components`), Pillow (`ImageFont`), Matplotlib (`DejaVuSans-Bold.ttf`) | [SciPy](https://github.com/scipy/scipy) (Lisensi BSD-3-Clause), [Pillow](https://github.com/python-pillow/Pillow) (Lisensi HPND), [Matplotlib](https://github.com/matplotlib/matplotlib) | Pengelompokan komponen karakter dan pembuatan template huruf/angka pada metode klasik 3 (`02_metode_klasik.ipynb`) |
+| Google Gemini (Gemini Flash 3.5) | [Google Gemini](https://gemini.google.com) | Bantuan pembuatan dan perapihan kode metode klasik pada `02_metode_klasik.ipynb` |
